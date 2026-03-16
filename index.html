@@ -1,0 +1,325 @@
+<!Doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ranjeet Bisen — Portfolio</title>
+  <!-- Font Awesome for social icons (optional offline: replace with local SVGs) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- theme-wrap contains the checkbox that toggles CSS variables WITHOUT JS. Replace the checkbox with checked by default if you want light theme. -->
+  <div class="theme-wrap">
+    <input type="checkbox" id="themeToggle" aria-label="toggle theme">
+    <div class="page-root">
+      <div class="container">
+        <!-- Header -->
+        <header>
+          <div class="logo"><img src="profile.jpg" alt="logo">Ranjeet</div>
+          <nav>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#certs">Certifications</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="theme-toggle">
+            <!-- static day/night toggle using checkbox -->
+            <label for="themeToggle" class="toggle-label" title="Day / Night">
+              <span class="toggle-dot" aria-hidden="true"></span>
+            </label>
+          </div>
+        </header>
+
+        <!-- Home -->
+        <section id="home" class="home">
+          <div class="intro">
+            <h1>Hi, I'm <span class="accent">Ranjeet</span></h1>
+            <p class="muted">A passionate student and developer. I build simple, clean and responsive websites and UI experiments. I love learning backend and working with containers.</p>
+            <a class="btn" href="resume.pdf" download>Download Resume</a>
+            <div style="height:1rem"></div>
+            <div class="socials" aria-label="social links">
+              <a href="https://github.com/Ranjeettttttt/initaial-" title="Github"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/ranjeet-bisen-771746223/overlay/about-this-profile/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B8g%2FHJYn3TWGM0v%2BtSLGVhg%3D%3D" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://www.instagram.com/" title="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.bing.com/ck/a?!&&p=ef276d86b9da953e88a76a48584b948e69c16205939428450fda8935c9ead1f9JmltdHM9MTc2MDMxMzYwMA&ptn=3&ver=2&hsh=4&fclid=1b6e7bc6-d470-61e3-0077-6dacd52560be&psq=twitter&u=a1aHR0cHM6Ly90d2l0dGVyLmNvbS8_bGFuZz1lbi1pbg" title="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+
+          <aside class="profile-card">
+            <!-- Profile image uses animation (float) and transition -->
+            <img src="developer.png" alt="profile photo">
+            <div class="muted">Frontend & Backend • BTech Student</div>
+          </aside>
+        </section>
+
+        <!-- About -->
+        <section id="about">
+          <div class="section-title"><h2>About</h2></div>
+          <div class="about">
+            <div class="text">
+              <p>I am a BTech student learning full-stack development. I like building projects that solve small problems and create learning resources for others. I come from Balaghat and enjoy working on my family's fish farm in my free time.</p>
+
+              <!-- details element provides a Read more button WITHOUT JS -->
+              <details>
+                <summary class="btn" style="display:inline-block;">Read more</summary>
+                <p style="margin-top:.75rem;color:var(--muted)">I am currently improving my English and preparing for interviews at MNCs. My short-term goal is to get a job in a top company; long-term I aim for managerial roles. I enjoy learning REST APIs and backend development.</p>
+              </details>
+            </div>
+
+            <div class="pic"><img src="rinku.jpg" alt="about photo"></div>
+          </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+          <div class="section-title"><h2>Skills</h2></div>
+          <div class="skills-grid">
+            <div class="skill-bars">
+              <div class="skill">
+                <div class="label">
+                  <span class="skill-left">
+                    <img src="html.png" alt="HTML" class="skill-icon">
+                    <span>HTML</span>
+                  </span>
+                  <span>90%</span>
+                </div>
+                <div class="progress" aria-hidden="true"><span style="--val:90%"></span></div>
+              </div>
+
+              <div class="skill">
+                <div class="label">
+                  <span class="skill-left">
+                    <img src="css.png" alt="CSS" class="skill-icon">
+                    <span>CSS</span>
+                  </span>
+                  <span>88%</span>
+                </div>
+                <div class="progress"><span style="--val:88%"></span></div>
+              </div>
+
+              <div class="skill">
+                <div class="label">
+                  <span class="skill-left">
+                    <img src="js.png" alt="JavaScript" class="skill-icon">
+                    <span>JavaScript</span>
+                  </span>
+                  <span>75%</span>
+                </div>
+                <div class="progress"><span style="--val:75%"></span></div>
+              </div>
+
+              <div class="skill">
+                <div class="label">
+                  <span class="skill-left">
+                    <img src="https://static.vecteezy.com/system/resources/previews/049/401/766/non_2x/react-icon-on-white-square-button-free-png.png" alt="React" class="skill-icon">
+                    <span>React</span>
+                  </span>
+                  <span>70%</span>
+                </div>
+                <div class="progress"><span style="--val:70%"></span></div>
+              </div>
+
+              <div class="skill">
+                <div class="label">
+                  <span class="skill-left">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.KCIv59_ZSAEcvQxWnRiU5wHaEN?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Node.js" class="skill-icon">
+                    <span>Node js</span>
+                  </span>
+                  <span>65%</span>
+                </div>
+                <div class="progress"><span style="--val:65%"></span></div>
+              </div>
+
+              <div class="skill">
+                <div class="label">
+                  <span class="skill-left">
+                    <img src="https://ajeetchaulagain.com/static/7cb4af597964b0911fe71cb2f8148d64/87351/express-js.png" alt="Express" class="skill-icon">
+                    <span>Express js</span>
+                  </span>
+                  <span>60%</span>
+                </div>
+                <div class="progress"><span style="--val:60%"></span></div>
+              </div>
+            </div>
+
+            <div class="circle-wrap">
+              <div class="circle" style="--deg:calc(360 * 0.9);">
+                <img src="html.png" alt="HTML" class="circle-icon">
+                90%
+                <div class="circle-label">html</div>
+              </div>
+              <div class="circle" style="--deg:calc(360 * 0.88);">
+                <img src="css.png" alt="CSS" class="circle-icon">
+                88%
+                <div class="circle-label">CSS</div>
+              </div>
+              <div class="circle" style="--deg:calc(360 * 0.75);">
+                <img src="js.png" alt="JS" class="circle-icon">
+                75%
+                <div class="circle-label">JS</div>
+              </div>
+              <div class="circle" style="--deg:calc(360 * 0.70);">
+                <img src="https://static.vecteezy.com/system/resources/previews/049/401/766/non_2x/react-icon-on-white-square-button-free-png.png" alt="React" class="circle-icon">
+                70%
+                <div class="circle-label">React</div>
+              </div>
+              <div class="circle" style="--deg:calc(360 * 0.65);">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.KCIv59_ZSAEcvQxWnRiU5wHaEN?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Node.js" class="circle-icon">
+                65%
+                <div class="circle-label">Node js</div>
+              </div>
+              <div class="circle" style="--deg:calc(360 * 0.60);">
+                <img src="https://ajeetchaulagain.com/static/7cb4af597964b0911fe71cb2f8148d64/87351/express-js.png" alt="Express" class="circle-icon">
+                60%
+                <div class="circle-label">Express</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Certifications -->
+        <section id="certs">
+          <div class="section-title"><h2>Certifications</h2></div>
+          <p class="muted">These are My Certifications</p>
+          <div class="certs">
+            <article class="cert">
+              <div class="title">Docker Fundamentals</div>
+              <div class="muted">Elision Empower Yourself — 2024</div>
+              <a class="cert-btn" href="final Docker.JPG" target="_blank" rel="noopener">Open Certificate</a>
+            </article>
+
+            <article class="cert">
+              <div class="title">Designing Web
+Pages Using HTML and CSS</div>
+              <div class="muted">Online Course — 2025</div>
+              <a class="cert-btn" href="Designing Web Pages Using HTML and CSS Training - Certificate of Completion (1).pdf" target="_blank" rel="noopener">Open Certificate</a>
+            </article>
+
+            <article class="cert">
+              <div class="title">Full Stack
+Development: Let's begin</div>
+              <div class="muted">Institute — 2025</div>
+              <a class="cert-btn" href="Full Stack Development_ Let's begin Training - Certificate of Completion.pdf" target="_blank" rel="noopener">Open Certificate</a>
+            </article>
+
+            <article class="cert">
+              <div class="title">Git and GitHub:
+Mastering Version Control</div>
+              <div class="muted">Institute — 2025</div>
+              <a class="cert-btn" href="Git and GitHub_ Mastering Version Control Training - Certificate of Completion (1).pdf" target="_blank" rel="noopener">Open Certificate</a>
+            </article>
+
+            <article class="cert">
+              <div class="title">Java DSA And System Design</div>
+              <div class="muted">Institute — 2025</div>
+              <a class="cert-btn" href="PW SKILLS.png" target="_blank" rel="noopener">Open Certificate</a>
+            </article>
+
+          
+          </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+          <div class="section-title"><h2>Projects</h2></div>
+          <p class="muted">Interactive & responsive project cards.</p>
+          <div class="projects-grid">
+            <!-- 6 sample project cards -->
+            <article class="project">
+              <img src="https://s3-alpha.figma.com/hub/file/4804648487/51dadeba-428e-4265-ba8e-bfb2bcb0cbda-cover.png" alt="project 1">
+              <div class="meta">
+                <strong>Portfolio Website</strong>
+                <div class="muted">HTML, CSS, JS</div>
+              </div>
+            </article>
+
+            <article class="project">
+              <img src="https://static.vecteezy.com/system/resources/previews/006/506/843/original/unique-modern-flat-design-concept-of-task-management-for-website-and-mobile-website-easy-to-edit-and-customize-illustration-free-vector.jpg" alt="project 2">
+              <div class="meta">
+                <strong>Task Manager</strong>
+                <div class="muted">Node, Express</div>
+              </div>
+            </article>
+
+            <article class="project">
+              <img src="https://inteliqoservices.com/wp-content/uploads/2023/10/Aquafy-%E2%80%93-Aqua-Farming-Aquarium-XD-Template-768x488.jpg" alt="project 3">
+              <div class="meta">
+                <strong>Fish-Farm App</strong>
+                <div class="muted">React, Firebase</div>
+              </div>
+            </article>
+
+            <article class="project">
+              <img src="https://tse2.mm.bing.net/th/id/OIP.d1HEh8ZTEmaXjYSGWjDvVwHaFj?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="project 4">
+              <div class="meta">
+                <strong>Chat App</strong>
+                <div class="muted">Socket.io</div>
+              </div>
+            </article>
+
+            <article class="project">
+              <img src="https://i.ytimg.com/vi/LooL6_chvN4/maxresdefault.jpg" alt="project 5">
+              <div class="meta">
+                <strong>REST API</strong>
+                <div class="muted">Express, MongoDB</div>
+              </div>
+            </article>
+
+            <article class="project">
+              <img src="https://cdn.sanity.io/images/pvn35iyy/production/1a608cd404baee2c346aa5afd28f9b1114ec79fa-2400x1254.png" alt="project 6">
+              <div class="meta">
+                <strong>Screen Recorder</strong>
+                <div class="muted">Electron</div>
+              </div>
+            </article>
+
+            <article class="project">
+              <img src="netflix.png" alt="project 7">
+              <div class="meta">
+                <strong>NETFLIX WEBSITE</strong>
+                <div class="muted">Express, MongoDB</div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+          <div class="section-title"><h2>Contact</h2></div>
+          <form action="mailto:your.email@example.com" method="post" enctype="text/plain">
+            <label class="muted">Name</label>
+            <input type="text" name="name" required placeholder="Your name">
+
+            <label class="muted">Email</label>
+            <input type="email" name="email" required placeholder="you@example.com">
+
+            <label class="muted">Message</label>
+            <textarea name="message" rows="5" placeholder="Write a message..." required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+          <div>© <strong>Ranjeet Bisen</strong> — Built with ❤️</div>
+          <div class="contact-actions">
+            <a href="tel:9399026797">Call</a>
+            <a href="mailto:bisenranjeet456@gmail.com">Email</a>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  
+</body>
+</html>
